@@ -1,0 +1,41 @@
+remote_transmitter:
+  pin: GPIO14
+  carrier_duty_percent: 50%
+
+climate:
+  - platform: daikin
+    name: "Daikin Airconditioner"
+    disabled_by_default: False
+  - platform: daikin_arc
+    name: "Daikin ARC Airconditioner"
+    disabled_by_default: True
+  - platform: daikin_brc
+    name: "Daikin BRC Airconditioner"
+    disabled_by_default: True
+  - platform: delonghi
+    name: "Delonghi Airconditioner"
+    disabled_by_default: True
+  - platform: fujitsu_general
+    name: "Fujitsu Airconditioner"
+    disabled_by_default: True
+  - platform: hitachi_ac344
+    name: "Hitachi AC344 Airconditioner"
+    disabled_by_default: True
+  - platform: hitachi_ac424
+    name: "Hitachi AC424 Airconditioner"
+    disabled_by_default: True
+  - platform: climate_ir_lg
+    name: "LG Airconditioner"
+    disabled_by_default: True
+  - platform: midea_ir
+    name: "Midea Airconditioner"
+    disabled_by_default: True
+  - platform: mitsubishi
+    name: "Mitsubishi Airconditioner"
+    disabled_by_default: True
+  - platform: tcl112
+    name: "TCL112 Airconditioner"
+    disabled_by_default: True
+  - platform: toshiba
+    name: "Toshiba Airconditioner"
+    disabled_by_default: True
